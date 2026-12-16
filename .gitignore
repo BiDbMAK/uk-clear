@@ -1,0 +1,11 @@
+.DS_Store
+._*
+__MACOSX/
+.env*
+*.local
+.idea/
+.vscode/
+__pycache__/
+*-workspace/
+*.zip
+!dist/uk-clear.zip
